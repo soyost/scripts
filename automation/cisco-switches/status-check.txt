@@ -60,6 +60,7 @@ sh port-channel summary\r
 sh mac address-table count\r
 sh vrf\r
 sh hsrp brief\r
+sh vpc role\r
 sh vpc brief\r
 sh ip bgp summary\r
 sh ip route vrf PROD\r
